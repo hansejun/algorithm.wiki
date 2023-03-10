@@ -1,13 +1,7 @@
 ### Redux-toolkit 으로 관리한 state와 그 이유
 - Product는 react-query로 관리하고, Cart만 Redux-Toolkit을 사용하여 관리
-<details>
-<summary>세준</summary>
-</details>
-<details>
-<summary>영우</summary>
-<p>
-redux toolkit을 처음 사용해보며 구조를 이해하는데 시간이 걸려 아쉬웠지만, 지원해주는 기능이 편리하여 앞으로 Context API로 상태관리를 할 수 없는 상황에는 고려해볼만한 상태관리 도구 같다고 느꼈습니다.
-</p>
+- <details><summary>세준</summary></details>
+- <details><summary>영우</summary><p>redux toolkit을 처음 사용해보며 구조를 이해하는데 시간이 걸려 아쉬웠지만, 지원해주는 기능이 편리하여 앞으로 Context API로 상태관리를 할 수 없는 상황에는 고려해볼만한 상태관리 도구 같다고 느꼈습니다.</p>
 </details>
 <details>
 <summary>세준 </summary>
