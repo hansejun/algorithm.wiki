@@ -7,7 +7,7 @@
 - <details><summary>지석</summary><p>기존에 Redux-toolkit을 다루어본 경험이 이번 기업 과제를 하는데 도움이 많이 됐다. Redux-toolkit을 활용해 장바구니를 구현하였는데, Redux-toolkit 자체적으로 객체의 불변성을 유지하여, 불변성을 유지하는 코드를 추가하지 않아 코드량이 적어졌다. 계층 구조가 다른 컴포넌트의 상태관리를 해야하는 상황이 리액트로 개발하면 필연적으로 마주치는 부분인데, 이런 상태관리 라이브러리를 사용하면 정말 편한 것 같다. Redux-toolkit 뿐 아니라 다른 상태관리 라이브러리도 관심을 가져야겠다.</p></details>
 - <details><summary>하은</summary><p>장바구니에 담은 상품의 상태를 전역적으로 관리하기 위해 redux-toolkit을 사용하였다. 처음에 thunk함수를 이용해서 reduce 호출을 지연시켜 장바구니 상태를 sessionstrage에 저장시켰는데 미들웨어라를 활용하는 더 좋은 방식을 알게 되었다. 이번 과제를 통해 redux-toolkit의 미들웨어를 사용해 볼 수 있어서 좋았다. 미들웨어에 대한 더 깊은 공부를 해보고 싶어졌다.</p></details>
 - <details><summary>해솔</summary><p>다양한 액션들과 연결되어 있는 카트 상품들을 Redux-toolkit을 통해 효율적으로 관리할 수 있었다. 이전엔 redux-thunk를 통해 미들웨어를 주로 구현했었는데 이번 프로젝트를 계기로 Redux 미들웨어를 조금 더 정확하고 깊이있게 알아보고 싶어졌다.</p></details>
-- <details>현우<summary></summary><p>Main페이지에서 장바구니에 담은 상품을 Reservation페이지에서 보여줘야했기에 전역 상태로 관리할 수 있는 Redux-toolkit을 사용하였다. 처음 사용하는거라 이해도가 조금 떨어져서 사용하면서 조금 힘들었지만 팀원분들이 Redux-toolkit을 통해 미들웨어나 초기값들을 사용하는 걸 보고 효용성을 느낄 수 있었고 조금 더 공부해보고자 하는 의욕이 생겼다.</p></details>
+- <details><summary>현우</summary><p>Main페이지에서 장바구니에 담은 상품을 Reservation페이지에서 보여줘야했기에 전역 상태로 관리할 수 있는 Redux-toolkit을 사용하였다. 처음 사용하는거라 이해도가 조금 떨어져서 사용하면서 조금 힘들었지만 팀원분들이 Redux-toolkit을 통해 미들웨어나 초기값들을 사용하는 걸 보고 효용성을 느낄 수 있었고 조금 더 공부해보고자 하는 의욕이 생겼다.</p></details>
 
 
 <br/>
