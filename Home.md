@@ -1,7 +1,21 @@
 ### Redux-toolkit 으로 관리한 state와 그 이유
+- Product는 react-query로 관리하고, Cart만 Redux-Toolkit을 사용하여 관리
+<details>
+<summary>세준</summary>
+</details>
+<details>
+<summary>영우</summary>
+<p>
+redux toolkit을 처음 사용해보며 구조를 이해하는데 시간이 걸려 아쉬웠지만, 지원해주는 기능이 편리하여 앞으로 Context API로 상태관리를 할 수 없는 상황에는 고려해볼만한 상태관리 도구 같다고 느꼈습니다.
+</p>
+</details>
+<details>
+<summary>세준 </summary>
+</details>
+<details>
+<summary>세준 </summary>
+</details>
 
-- [ ]  Product는 react-query로 관리하고, Cart만 Redux-Toolkit을 사용하여 관리
-- 세준 :
 - 영우 : redux toolkit을 처음 사용해보며 구조를 이해하는데 시간이 걸려 아쉬웠지만, 지원해주는 기능이 편리하여 앞으로 Context API로 상태관리를 할 수 없는 상황에는 고려해볼만한 상태관리 도구 같다고 느꼈습니다.
 - 원호 : Redux와 달리 Redux-Toolkit을 사용하니 state 값을 변경할 때 불변성을 따로 유지할 필요 없이 직접적으로 state 값을 수정하면 돼서 상태변화 로직을 작성하는게 편리하다고 느꼈습니다.
 - 일곤 : 이번 과제에서는 Main과 Reservation 두 페이지만 있고, Main에서 보여주는 Products를 Reservation 페이지에서 관리할 필요가 없다고 판단하여 Redux로 관리하지 않았다. Redux의 가장 큰 장점은 상태가 어떻게 될 지 예측이 가능한 것이라고 생각한다. Cart는 add, delete, count, discount등 다양한 action이 필요한데, Redux를 사용하여 예측 가능한 상태로 관리할 수 있었다.
